@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Shaik Mehanaj - Portfolio</title>
+
+  <!-- Fonts & Icons -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.0/font/bootstrap-icons.css" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="container">
+    <!-- Sidebar -->
+    <aside class="sidebar">
+      <div class="profile">
+        <img src="mehanaj.jpg" alt="Shaik Mehanaj" class="profile-img">
+        <h1>Shaik Mehanaj</h1>
+        <p>Full Stack Developer</p>
+        <div class="social-links">
+          <a href="https://github.com/shaikMehanaj15" target="_blank"><i class="fab fa-github"></i></a>
+          <a href="https://www.linkedin.com/in/shaik-mehanaj-4b1912234" target="_blank"><i class="fab fa-linkedin"></i></a>
+        </div>
+        <a href="shaik resume.pdf" target="_blank" class="btn-view"><i class="bi bi-file-earmark-pdf"></i> View Resume</a>
+        <a href="shaik resume.pdf" download class="btn-download"><i class="bi bi-download"></i> Download Resume</a>
+      </div>
+
+      <nav class="nav-menu">
+        <ul>
+          <li><a href="#home" class="active"><i class="bi bi-house-door"></i> Home</a></li>
+          <li><a href="#experience"><i class="bi bi-briefcase"></i> Experience</a></li>
+          <li><a href="#education"><i class="bi bi-mortarboard"></i> Education</a></li>
+          <li><a href="#projects"><i class="bi bi-kanban"></i> Projects</a></li>
+          <li><a href="#certifications"><i class="bi bi-award"></i> Certifications</a></li>
+          <li><a href="#skills"><i class="bi bi-bar-chart"></i> Skills</a></li>
+          <li><a href="#contact"><i class="bi bi-envelope"></i> Contact</a></li>
+        </ul>
+      </nav>
+    </aside>
+
+    <!-- Main Content -->
+    <main class="main-content">
+
+      <!-- Hero Section -->
+      <section id="home" class="hero">
+        <h2>Hi, I'm <span class="highlight">Shaik Mehanaj</span></h2>
+        <p>Passionate <span class="typed-text"></span></p>
+        <a href="#contact" class="btn-primary"><i class="bi bi-chat-dots"></i> Hire Me</a>
+      </section>
+
+      <!-- Experience -->
+      <section id="experience" class="section">
+        <h2 class="section-title">Experience</h2>
+        <div class="experience-container">
+          <div class="experience-card">
+            <div class="exp-icon"><i class="bi bi-code-slash"></i></div>
+            <div class="exp-content">
+              <h3>Junior GIS Engineer</h3>
+              <h4>TAO Digital India Pvt Ltd — Hyderabad</h4>
+              <p class="duration">Nov 2024 – Jun 2025</p>
+              <ul>
+                <li>Emotion tagging for AI Training – Trained in emotion tagging to identify and classify 
+speaker emotions from audio data. Analyzed vocal tone, pitch, and intensity to 
+accurately describe emotions for Siri grader training, enhancing AI’s ability to recognize 
+and respond to user emotions effectively. </li>
+                <li>Audio Transcription Project – Trained in audio transcription, converting spoken language 
+from interviews, meetings, lectures, and conversations into accurate written text for 
+analysis and record-keeping. Ensured clarity, coherence, and adherence to linguistic 
+standards to enhance data usability.</li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- <div class="experience-card">
+            <div class="exp-icon"><i class="bi bi-laptop"></i></div>
+            <div class="exp-content">
+              <h3>Intern - Full Stack Developer</h3>
+              <h4>BLACKBUCKS (IIDT)</h4>
+              <p class="duration">May 2024 – Oct 2024</p>
+              <ul>
+                <li>Built dynamic web modules using Spring Boot and ReactJS.</li>
+                <li>Implemented authentication and CRUD APIs for modular microservices.</li>
+                <li>Collaborated with a team of 5 developers for production-level projects.</li>
+              </ul>
+            </div>
+          </div> -->
+        </div>
+      </section>
+
+      <!-- Education -->
+      <section id="education" class="section">
+        <h2 class="section-title">Education</h2>
+        <div class="education-container">
+          <div class="education-card">
+            <div class="edu-icon"><i class="bi bi-mortarboard-fill"></i></div>
+            <div class="edu-content">
+              <h3>B.Tech in Computer Science & Engineering</h3>
+              <h4>KKR & KSR Institute of Technology & Sciences, JNTUK</h4>
+              <p class="duration">2020 – 2024</p>
+              <p><strong>CGPA:</strong> 8.7 / 10</p>
+            </div>
+          </div>
+
+          <div class="education-card">
+            <div class="edu-icon"><i class="bi bi-book"></i></div>
+            <div class="edu-content">
+              <h3>Intermediate (M.P.C)</h3>
+              <h4>Sri Chaitanya Junior College</h4>
+              <p class="duration">2018 – 2020</p>
+              <p><strong>Percentage:</strong> 9.7 / 10</p>
+            </div>
+          </div>
+
+          <div class="education-card">
+            <div class="edu-icon"><i class="bi bi-clipboard-check"></i></div>
+            <div class="edu-content">
+              <h3>SSC (10th Grade)</h3>
+              <h4>Sri Chaitanya School</h4>
+              <p class="duration">2017 – 2018</p>
+              <p><strong>GPA:</strong> 9.7 / 10</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Projects -->
+      <section id="projects" class="section">
+        <h2 class="section-title">Projects</h2>
+        <div class="projects-container">
+
+          <div class="project-card">
+            <h3>Smart Traffic Emergency System Implementation</h3>
+            <ul>
+              <li>Designed IoT-based system using Arduino, Raspberry Pi, and RFID to detect emergency vehicles.</li>
+              <li>Cut intersection response time by 40%, improving safety in over 200 test runs.</li>
+              <li>Processed real-time traffic data, triggering accurate signal changes with 99% success.</li>
+            </ul>
+          </div>
+
+          <div class="project-card">
+            <h3>Bus Reservation System – Full Stack</h3>
+            <ul>
+              <li>Developed a Spring Boot + ReactJS platform supporting 100+ users.</li>
+              <li>Implemented wallet integration, PDF e-ticketing, and two-level role-based security.</li>
+              <li>Reduced booking errors by 25% and improved report generation speed by 30%.</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- Certifications -->
+      <section id="certifications" class="section">
+        <h2 class="section-title">Certifications</h2>
+        <div class="cert-container">
+          <div class="cert-card">
+            <i class="bi bi-award-fill cert-icon"></i>
+            <div class="cert-content">
+              <h3>Java Full Stack Development</h3>
+              <p>Issued by: Blackbucks (IIDT)</p>
+            </div>
+          </div>
+
+          <div class="cert-card">
+            <i class="bi bi-award-fill cert-icon"></i>
+            <div class="cert-content">
+              <h3>Python for Data Science</h3>
+              <p>Issued by: NPTEL</p>
+            </div>
+          </div>
+
+          <div class="cert-card">
+            <i class="bi bi-award-fill cert-icon"></i>
+            <div class="cert-content">
+              <h3>Talent Next Java Full Stack</h3>
+              <p>Issued by: Wipro</p>
+          </div>
+          </div>
+
+          <div class="cert-card">
+            <i class="bi bi-award-fill cert-icon"></i>
+            <div class="cert-content">
+              <h3>Azure AI Fundamentals</h3>
+              <p>Issued by: Microsoft</p>
+          </div>
+          </div>
+      
+      </section>
+
+      <!-- Skills -->
+      <section id="skills" class="section">
+        <h2 class="section-title">Skills</h2>
+        <div class="skills-container">
+          <div class="skill">
+  <i class="fas fa-code"></i> C Programming
+</div>
+
+          <div class="skill"><i class="fab fa-java"></i> Java / Spring Boot</div>
+          <div class="skill"><i class="fab fa-js"></i> JavaScript / React</div>
+          <div class="skill"><i class="fab fa-python"></i> Python</div>
+          <div class="skill"><i class="bi bi-database"></i> MySQL / SQL</div>
+          <div class="skill"><i class="bi bi-git"></i> Git / GitHub</div>
+          <div class="skill"><i class="bi bi-server"></i> REST APIs</div>
+        </div>
+      </section>
+
+      <!-- Contact -->
+      <section id="contact" class="section">
+        <h2 class="section-title">Contact</h2>
+        <div class="contact-container">
+          <p><i class="bi bi-envelope"></i> <a href="mailto:shaikmehanaj1234@gmail.com">shaikmehanaj1234@gmail.com</a></p>
+          <p><i class="bi bi-phone"></i> +91 7416871318</p>
+          <p><i class="bi bi-geo-alt"></i> Hyderabad, Telangana, India</p>
+          <div class="social-links contact-social">
+            <a href="https://github.com/shaikMehanaj15" target="_blank"><i class="fab fa-github"></i></a>
+            <a href="https://www.linkedin.com/in/shaik-mehanaj-4b1912234" target="_blank"><i class="fab fa-linkedin"></i></a>
+          </div>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
